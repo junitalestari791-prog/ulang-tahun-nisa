@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lobby Museum — Museum Kenangan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-lobby">
+
+<a class="site-mark" href="index.html">Museum Kenangan</a>
+
+<div class="door-overlay" id="door-overlay">
+  <div class="door-panel left"></div>
+  <div class="door-panel right"></div>
+</div>
+
+<section class="section lobby" style="min-height:100vh; display:flex; flex-direction:column; justify-content:center;">
+  <h2 class="reveal">Lobby Museum</h2>
+  <p class="lobby-sub reveal">Pilih pintu pamerannya.</p>
+  <div class="doors">
+    <a class="door-card reveal" data-door-link href="exhibition-1.html">
+      <div class="num">Exhibition No. 01</div>
+      <div class="tagline">Open When<br>You're Happy</div>
+      <div class="door-title">Tentang Versi Kamu yang Lagi Bahagia</div>
+    </a>
+    <a class="door-card reveal" data-door-link href="exhibition-2.html">
+      <div class="num">Exhibition No. 02</div>
+      <div class="tagline">Open When<br>You're Sad</div>
+      <div class="door-title"> Tentang Kamu yang Selalu Berusaha Baik-Baik Aja</div>
+    </a>
+    <a class="door-card reveal" data-door-link href="exhibition-3.html">
+      <div class="num">Exhibition No. 03</div>
+      <div class="tagline">Open On<br>Your Birthday</div>
+      <div class="door-title">Tentang Hari Ini dan Hari-Hari Berikutnya</div>
+    </a>
+  </div>
+</section>
+
+<audio id="bg-audio" src="assets/audio/main-theme.mp3" preload="auto" loop></audio>
+<button class="music-toggle" id="music-toggle" aria-label="Kontrol musik latar">
+  <span class="icon-play">▶</span>
+  <span class="icon-pause">❚❚</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exhibition No. 01 — Museum Kenangan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-exhibition">
+
+<a class="site-mark" href="index.html">Museum Kenangan</a>
+
+<div class="door-overlay" id="door-overlay">
+  <div class="door-panel left"></div>
+  <div class="door-panel right"></div>
+</div>
+
+<section class="section" style="padding-top:160px;">
+  <div class="exhibition-header reveal">
+    <div class="num">Exhibition No. 01</div>
+    <div class="tagline">Open When You're Happy</div>
+    <h3>Tentang Versi Kamu yang Lagi Bahagia</h3>
+  </div>
+  <div class="photo-grid">
+    <figure class="frame reveal"><img src="assets/img/exhibition1.jpeg" alt="Nisa, momen ceria 1" loading="lazy" onerror="imgFallback(this)"><figcaption>01</figcaption></figure>
+    <figure class="frame reveal"><img src="assets/img/exhibiton1b.jpeg" alt="Nisa, momen ceria 2" loading="lazy" onerror="imgFallback(this)"><figcaption>02</figcaption></figure>
+    <figure class="frame reveal"><img src="assets/img/exhibition1c.jpeg" alt="Nisa, momen ceria 3" loading="lazy" onerror="imgFallback(this)"><figcaption>03</figcaption></figure>
+  </div>
+  <div class="memo-card reveal">
+    <p>Aku tuh udah pernah bilang kan, kalau aku selalu ikut seneng sama apa pun yang bikin kamu seneng. Ya, mungkin kadang ada rasa takut juga. Takut kalau suatu hari nanti hal yang bikin kamu bahagia justru jadi hal yang paling bikin kamu sakit. Tapi terlepas dari rasa takut itu, aku selalu berdoa semoga semua hal yang bikin kamu bahagia hari ini akan tetap jadi alasan kamu tersenyum di hari-hari berikutnya. Aku juga selalu berdoa supaya hal-hal baik selalu dateng ke hidup kamu. Orang-orang baik, kesempatan baik, cerita baik, dan apa pun yang bisa bikin kamu merasa dicintai dan dihargai. Karena menurutku, kamu memang deserve buat dapet semua kebahagiaan itu. And maybe this sounds kind of ridiculous, but liat kamu bahagia selalu jadi kebahagiaan tersendiri buat aku. Jadi di mana pun kamu berada, dan apa pun yang lagi kamu hadapi, aku harap kamu selalu punya alasan untuk selalu bahagia dan merasa pantas untuk dicintai.
+</p>
+  </div>
+  <div class="exhibition-nav">
+    <a class="btn-secondary" href="lobby.html">‹ Kembali ke Lobby</a>
+    <a class="btn-primary" data-door-link href="exhibition-2.html">Lanjut ke Exhibition 02 ›</a>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Tutup">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<audio id="bg-audio" src="assets/audio/main-theme.mp3" preload="auto" loop></audio>
+<button class="music-toggle" id="music-toggle" aria-label="Kontrol musik latar">
+  <span class="icon-play">▶</span>
+  <span class="icon-pause">❚❚</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

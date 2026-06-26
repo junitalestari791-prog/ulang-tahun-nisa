@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Museum Kenangan — Untuk Nisa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-index">
+
+<a class="site-mark" href="index.html">Museum Kenangan</a>
+
+<div class="door-overlay" id="door-overlay">
+  <div class="door-panel left"></div>
+  <div class="door-panel right"></div>
+</div>
+
+<div class="popup-backdrop" id="music-popup">
+  <div class="popup-card">
+    <p>Untuk pengalaman yang lebih berkesan, aktifkan musik latar museum.</p>
+    <div class="popup-actions">
+      <button class="popup-btn-primary" id="popup-music-on">🎵 Aktifkan Suasana Museum</button>
+      <button class="popup-btn-secondary" id="popup-music-off">Lanjut Tanpa Musik</button>
+    </div>
+  </div>
+</div>
+
+<section class="hero" id="hero">
+  <img class="icon-mascot" src="ikon.png" alt="Ikon Museum Kenangan" width="265" onerror="this.style.display='none'">
+  <div class="hero-eyebrow">Museum Kenangan</div>
+  <h1>HaBede Yachhh,<span class="gold">My Babygurl Nisa Slebeww</span></h1>
+  <p class="subtitle">I made the web using my heart and brain sampe mataku hampir juling liat code nya</p>
+  <p class="subtitle">Semoga kamu suka yahh</p>
+  <button class="btn-primary" id="start-btn" data-next="kenapa-museum.html">Mulai Perjalanan</button>
+</section>
+
+<audio id="bg-audio" src="assets/audio/main-theme.mp3" preload="auto" loop></audio>
+<button class="music-toggle" id="music-toggle" aria-label="Kontrol musik latar">
+  <span class="icon-play">▶</span>
+  <span class="icon-pause">❚❚</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

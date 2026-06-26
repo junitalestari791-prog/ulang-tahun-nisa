@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exhibition No. 02 — Museum Kenangan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-exhibition">
+
+<a class="site-mark" href="index.html">Museum Kenangan</a>
+
+<div class="door-overlay" id="door-overlay">
+  <div class="door-panel left"></div>
+  <div class="door-panel right"></div>
+</div>
+
+<section class="section" style="padding-top:160px;">
+  <div class="exhibition-header reveal">
+    <div class="num">Exhibition No. 02</div>
+    <div class="tagline">Open When You're Sad</div>
+    <h3>Tentang Kamu yang Selalu Berusaha Baik-Baik Aja</h3>
+  </div>
+  <div class="photo-grid">
+    <figure class="frame reveal"><img src="assets/img/exhibition2a.jpeg" alt="Nisa, momen tenang 1" loading="lazy" onerror="imgFallback(this)"><figcaption>01</figcaption></figure>
+    <figure class="frame reveal"><img src="assets/img/exhibition2b.jpeg" alt="Nisa, momen tenang 2" loading="lazy" onerror="imgFallback(this)"><figcaption>02</figcaption></figure>
+    <figure class="frame reveal"><img src="assets/img/exhibition2c.jpeg" alt="Nisa, momen tenang 3" loading="lazy" onerror="imgFallback(this)"><figcaption>03</figcaption></figure>
+  </div>
+  <div class="memo-card reveal">
+    <p>Aku tau kok, apa yang kamu hadapi pasti sesuatu yang berat buat kamu. Dan aku juga tau kalau kamu tuh sering banget nutupin kesedihan kamu dan berusaha keliatan kayak semuanya baik-baik aja. Padahal kalau kamu mau ngeluh, nangis, marah, atau cerita kalau semuanya lagi berat, itu gapapa banget. Mungkin kamu mikir itu percuma karena nggak akan ada yang bener-bener ngerti apa yang kamu rasain. Tapi menurut aku, nggak ada salahnya buat memvalidasi perasaan kamu sendiri. Nggak ada salahnya buat nganggap apa yang kamu rasain itu wajar dan ngeluarin semua isi hati kamu. Fun fact sih, gatau ini fun atau nggak. Tapi setiap kali kamu cerita tentang masalah yang lagi kamu hadapi ke aku, mungkin pas itu aku keliatannya cuma ngasih saran atau nyemangatin kamu doang. Padahal percaya atau nggak, sepanjang perjalanan pulang aku sering kepikiran dan sedih karena kamu harus ngelewatin semua itu. Aku selalu mikir kalau kamu tuh nggak pantes buat ngalamin hal-hal yang nyakitin kayak gitu. Dan aku juga mau minta maaf atas semua hal yang udah kamu lewatin selama ini. Di saat dunia kadang nggak ada di pihak kamu. Di saat orang-orang mandang kamu rendah. Di saat orang-orang nggak ngeliat seberapa berharganya diri kamu. Aku selalu bilang ke diri aku sendiri, dan sekarang aku mau bilang langsung ke kamu. Aku bangga sama kamu. Aku bangga karena kamu masih bertahan sampai hari ini. Terlepas dari apa pun alasan yang bikin kamu bertahan, aku mau ngucapin terima kasih. Terima kasih karena udah bertahan sejauh ini. Terima kasih karena masih ada di dunia ini. Dan terima kasih karena tanpa kamu sadar, kamu udah jadi salah satu tokoh penting dalam hidup aku.</p>
+  </div>
+  <div class="exhibition-nav">
+    <a class="btn-secondary" href="lobby.html">‹ Kembali ke Lobby</a>
+    <a class="btn-primary" data-door-link href="exhibition-3.html">Lanjut ke Exhibition 03 ›</a>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Tutup">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<audio id="bg-audio" src="assets/audio/main-theme.mp3" preload="auto" loop></audio>
+<button class="music-toggle" id="music-toggle" aria-label="Kontrol musik latar">
+  <span class="icon-play">▶</span>
+  <span class="icon-pause">❚❚</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

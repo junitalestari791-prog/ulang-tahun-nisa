@@ -1,0 +1,56 @@
+CARA NAMBAHIN FOTO & MUSIK
+============================
+
+STRUKTUR HALAMAN
+   index.html            -> halaman pembuka
+   kenapa-museum.html    -> halaman "Kenapa Museum?"
+   lobby.html            -> lobby, 5 pintu pameran
+   exhibition-1.html ... exhibition-5.html -> tiap pameran, halaman sendiri
+   ending.html           -> lorong, foto berdua + surat utama, penutup
+   style.css / script.js -> dipakai bareng oleh semua halaman di atas,
+                             jangan dihapus / dipindah
+
+1) MUSIK
+   Taruh file audio di:
+   assets/audio/main-theme.mp3
+   (harus persis nama ini, format mp3)
+   Musik otomatis lanjut dari posisi terakhir saat pindah halaman,
+   gak restart dari awal lagi.
+
+2) FOTO (total 16: 15 foto solo Nisa + 1 foto berdua)
+   Taruh di folder: assets/img/
+   Nama file harus persis seperti ini:
+
+   exhibition-1.html -> ex1-1.jpg, ex1-2.jpg, ex1-3.jpg
+   exhibition-2.html -> ex2-1.jpg, ex2-2.jpg, ex2-3.jpg
+   exhibition-3.html -> ex3-1.jpg, ex3-2.jpg, ex3-3.jpg
+   exhibition-4.html -> ex4-1.jpg, ex4-2.jpg, ex4-3.jpg
+   exhibition-5.html -> ex5-1.jpg, ex5-2.jpg, ex5-3.jpg
+   ending.html (foto berdua) -> final.jpg
+
+   Kalau formatnya .png/.jpeg, gampangnya rename aja file foto kamu
+   sesuai daftar di atas (atau edit src="..." di file HTML-nya).
+
+3) SEBELUM FOTO/MUSIK DITAMBAHIN
+   Web tetap rapi dibuka — foto kosong otomatis ganti jadi frame
+   placeholder, tombol musik tetap muncul tapi diem aja sampai
+   filenya ada.
+
+4) BACKGROUND & ICON (custom buatan kamu)
+   Taruh di assets/img/ dengan nama PERSIS seperti ini:
+
+   bg-index.png       -> background index.html              [SUDAH DIPASANG]
+   bg-kenapa.png       -> background kenapa-museum.html       [SUDAH DIPASANG]
+   bg-lobby.png        -> background lobby.html               [SUDAH DIPASANG]
+   bg-exhibition.png   -> background exhibition-1..5.html      [SUDAH DIPASANG]
+   bg-ending.jpg       -> background ending.html               [BELUM, nyusul]
+   icon.png            -> icon di halaman pembuka (index.html) [BELUM]
+
+   Kalau formatnya .png/.jpeg, gampangnya rename aja sesuai nama di atas.
+   Belum nambahin file-nya? Gak masalah, halaman tetap tampil rapi
+   (warna polos off-white), gak akan rusak/blank.
+
+5) BUKA WEBSITE-NYA
+   Double-click index.html, atau upload seluruh folder ini
+   (semua .html + style.css + script.js + folder assets) ke hosting
+   kayak Netlify/GitHub Pages biar bisa dibuka lewat link.
